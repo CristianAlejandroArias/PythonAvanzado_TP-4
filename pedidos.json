@@ -1,0 +1,18 @@
+[
+    {
+        "producto": "Auriculares Bluetooth",
+        "precio_producto": 50000.0,
+        "metodo_envio": "Env\u00edo Est\u00e1ndar",
+        "costo_envio": 5000.0,
+        "costo_total": 55000.0,
+        "tiempo_entrega": "5-7 d\u00edas"
+    },
+    {
+        "producto": "Monitor 24''",
+        "precio_producto": 150000.0,
+        "metodo_envio": "Env\u00edo Personalizado",
+        "costo_envio": 9000,
+        "costo_total": 159000.0,
+        "tiempo_entrega": "3 d\u00edas aprox."
+    }
+]
